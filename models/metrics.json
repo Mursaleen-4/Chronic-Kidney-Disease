@@ -1,0 +1,27 @@
+{
+    "LogisticRegression": {
+        "best_params": {
+            "C": 1,
+            "solver": "liblinear"
+        },
+        "test_accuracy": 1.0,
+        "model_path": "models\\LogisticRegression_model.pkl"
+    },
+    "RandomForest": {
+        "best_params": {
+            "max_depth": null,
+            "n_estimators": 10,
+            "random_state": 42
+        },
+        "test_accuracy": 1.0,
+        "model_path": "models\\RandomForest_model.pkl"
+    },
+    "SVM": {
+        "best_params": {
+            "C": 0.1,
+            "kernel": "linear"
+        },
+        "test_accuracy": 0.9875,
+        "model_path": "models\\SVM_model.pkl"
+    }
+}
